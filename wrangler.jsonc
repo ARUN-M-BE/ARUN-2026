@@ -23,8 +23,8 @@
     "NEXT_PUBLIC_SITE_URL": "https://arun-m.in",
     "NEXTAUTH_URL": "https://arun-m.in",
     "NEXT_PUBLIC_API_URL": "https://api.arun-m.in",
-    "DATABASE_URL":"postgresql://neondb_owner:npg_9qjlOrcT4ImV@ep-wispy-pond-a1oope80-pooler.ap-southeast-1.aws.neon.tech/neondb?channel_binding=require&sslmode=require"
-    "DATABASE_URL_UNPOOLED":"postgresql://neondb_owner:npg_9qjlOrcT4ImV@ep-wispy-pond-a1oope80.ap-southeast-1.aws.neon.tech/neondb?channel_binding=require&sslmode=require"
+    "DATABASE_URL":"postgresql://neondb_owner:npg_9qjlOrcT4ImV@ep-wispy-pond-a1oope80-pooler.ap-southeast-1.aws.neon.tech/neondb?channel_binding=require&sslmode=require",
+    "DATABASE_URL_UNPOOLED":"postgresql://neondb_owner:npg_9qjlOrcT4ImV@ep-wispy-pond-a1oope80.ap-southeast-1.aws.neon.tech/neondb?channel_binding=require&sslmode=require",
     "ADMIN_EMAIL": "arun@arun-m.in",
     "API_MANAGEMENT_URL": "https://api.arun-m.in",
     "NEON_BRANCH": "production",
