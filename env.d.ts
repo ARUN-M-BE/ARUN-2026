@@ -16259,3 +16259,5 @@ declare abstract class WorkflowInstance {
      */
     public subscribe(options?: WorkflowInstanceSubscribeOptions): Promise<WorkflowInstanceSubscription>;
 }
+
+
